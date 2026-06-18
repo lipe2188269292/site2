@@ -84,5 +84,13 @@ nav a:hover{
     background-color: forestgreen;
     color: azure;
     border: 5px solid black;
+
+}
+footer {
+    margin-top: 10px;
+    color: aliceblue;
+    background-color: blue;
+    padding: 60px;
+    font-size: 25px;
     
 }
